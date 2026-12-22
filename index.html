@@ -98,8 +98,8 @@ section{margin-top:48px}
 <h2>What leaves your iPhone</h2>
 <ul class="list">
 <li><h3>Book title and author</h3><p>Sent to Open Library, and sometimes Google Books, to find a cover and author.</p></li>
-<li><h3>A sentence you flag</h3><p>Sent to our server, only if your version has the flag button and you choose to send a flag.</p></li>
-<li><h3>A voice download</h3><p>A file request to Hugging Face, when the app needs a voice it does not have.</p></li>
+<li><h3>A sentence you flag</h3><p>Sent to our server, only when you choose to flag a word that was read wrongly.</p></li>
+<li><h3>A voice download</h3><p>A file request to Hugging Face, only if the voice inside the app is missing or damaged.</p></li>
 <li><h3>A purchase</h3><p>Handled by Apple.</p></li>
 </ul>
 <p style="margin-top:16px">Any request over the internet shows your IP address to the service that receives it. Each outside service’s own privacy policy covers what it does with that.</p>
@@ -111,15 +111,14 @@ section{margin-top:48px}
 </section>
 <section>
 <h2>Flagged sentences</h2>
-<p>Newer versions of Wadsworth have a flag button for words that are read wrongly. If your version has no flag button, none of this applies to you.</p>
-<p>The first time you tap it, the app shows what a flag sends and asks before sending anything. After that, each tap sends one flag. It carries the sentence being read, the one before and the one after, the text given to the voice, the book’s title and author, and technical details: the voice, playback speed, app version, where the word is in the sentence, and which screen you were on.</p>
+<p>Wadsworth has a flag button for words that are read wrongly. The first time you tap it, the app shows what a flag sends and asks before sending anything. After that, each tap sends one flag. It carries the sentence being read, the one before and the one after, the text given to the voice, the book’s title and author, and technical details: the voice, playback speed, app version, where the word is in the sentence, and which screen you were on.</p>
 <p>A flag carries no name, account or device identifier. Our server uses your IP address to limit how many flags one sender can make in a day, and does not save it with the flag. It saves a scrambled code instead, which changes every day. Our hosting company, Supabase, may keep IP addresses in its own logs for a short time.</p>
 <p>We keep flagged sentences to fix how words are said, and may use them to train the voice. To work out a fix, we may pass them to AI services from Anthropic and OpenAI.</p>
 <p>To stop, open Settings in the app and turn off “Help fix pronunciations” under Feedback. That hides the button and drops any flags still waiting to be sent.</p>
 </section>
 <section>
 <h2>Voice downloads</h2>
-<p>In version 1.0, choosing the Zoey or Heart voice may download it once from Hugging Face, about 180 MB each. In newer versions Zoey comes inside the app, and a download happens only if her files are missing or damaged. The request contains nothing about you or your books beyond your IP address.</p>
+<p>Wadsworth’s voice, Zoey, comes inside the app. If her files are ever missing or damaged, the app downloads them again from Hugging Face, about 180 MB. The request contains nothing about you or your books beyond your IP address.</p>
 </section>
 <section>
 <h2>Payments</h2>
