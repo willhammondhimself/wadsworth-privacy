@@ -99,26 +99,26 @@ section{margin-top:48px}
 <ul class="list">
 <li><h3>Book title and author</h3><p>Sent to Open Library, and sometimes Google Books, to find a cover and author.</p></li>
 <li><h3>A sentence you flag</h3><p>Sent to our server, only when you choose to flag a word that was read wrongly.</p></li>
-<li><h3>A voice download</h3><p>A file request to Hugging Face, only if the voice inside the app is missing or damaged.</p></li>
+<li><h3>A voice download</h3><p>A file request to Hugging Face, only if the voice inside the app is missing, damaged or fails to load.</p></li>
 <li><h3>A purchase</h3><p>Handled by Apple.</p></li>
 </ul>
-<p style="margin-top:16px">Any request over the internet shows your IP address to the service that receives it. Each outside service’s own privacy policy covers what it does with that.</p>
+<p style="margin-top:16px">Any request over the internet shows your IP address to the service that receives it, and usually your iOS version and the languages set on your phone. Flags leave out the iOS version and languages. Each outside service’s own privacy policy covers what it does with that.</p>
 </section>
 <section>
 <h2>Covers and authors</h2>
 <p>When you add a book, the app sends its title and author to <a href="https://openlibrary.org">Open Library</a>, run by the Internet Archive. If that finds nothing, it asks Google Books. The title and author come from the file, its name or what you typed. The book’s text and file are not sent.</p>
-<p>A matching cover is downloaded from the same service. The app may look again later for a book that had no result, or for one with no author after an update.</p>
+<p>A matching cover is downloaded from the same service. The app may look again later for a book that had no result, for one with no author after an update, or when you change the title of a book that has no author.</p>
 </section>
 <section>
 <h2>Flagged sentences</h2>
-<p>Wadsworth has a flag button for words that are read wrongly. The first time you tap it, the app shows what a flag sends and who it is shared with, and nothing is sent unless you tap “Agree and send”. After that, each tap sends one flag. It carries the sentence being read, the one before and the one after, the text given to the voice, the book’s title and author, and technical details: the voice, playback speed, app version, where the word is in the sentence, and which screen you were on.</p>
+<p>Wadsworth has a flag button for words that are read wrongly. The first time you tap it, the app shows what a flag sends and who it is shared with, and nothing is sent unless you tap “Agree and send”. After that, each tap sends one flag. It carries the sentence being read, the one before and the one after, the text given to the voice, the book’s title and author, and technical details: the voice and its settings version, playback speed, app version and build, the versions of the parts that read the file and correct words, where the word is in the sentence, and which screen you were on. It also has a random number made for that one flag, so a retry is not stored twice.</p>
 <p>A flag carries no name, account or device identifier. Our server uses your IP address to limit how many flags one sender can make in a day, and does not save it with the flag. It saves a scrambled code instead, which changes every day. Our hosting company, Supabase, may keep IP addresses in its own logs for a short time.</p>
 <p>We keep flagged sentences to fix how words are said, and may use them to train the voice. To work out a fix, we share the sentences, our computer-made recordings of them, and the book’s title and author with AI services from OpenAI and Anthropic. We do this only for flags sent after you agreed to it in the app.</p>
 <p>To stop, open Settings in the app and turn off “Help fix pronunciations” under Feedback. That hides the button and drops any flags still waiting to be sent.</p>
 </section>
 <section>
 <h2>Voice downloads</h2>
-<p>Wadsworth’s voice, Zoey, comes inside the app. If her files are ever missing or damaged, the app downloads them again from Hugging Face, about 180 MB. The request contains nothing about you or your books beyond your IP address.</p>
+<p>Wadsworth’s voice, Zoey, comes inside the app. If her files are ever missing or damaged, or fail to load, the app downloads them again from Hugging Face, about 180 MB. The request says nothing about your books.</p>
 </section>
 <section>
 <h2>Payments</h2>
@@ -132,7 +132,7 @@ section{margin-top:48px}
 <h2>Changes and questions</h2>
 <p>If what the app sends changes, we will update this page before the new version ships. Questions? Write to <a href="mailto:wadsworthsupport@gmail.com">wadsworthsupport@gmail.com</a>.</p>
 </section>
-<p class="date">Last updated December 22, 2026</p>
+<p class="date">Last updated December 23, 2026</p>
 </main>
 </div>
 </body>
